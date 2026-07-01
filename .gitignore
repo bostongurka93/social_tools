@@ -4,3 +4,5 @@ notes.txt
 .vscode/
 prompts.jsonc
 .DS_store
+# I use local llms that are quite dum so it probably does more harm than good to include AGENTS.md in the repo
+AGENTS.md
