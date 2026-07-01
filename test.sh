@@ -6,7 +6,7 @@ while read -r line; do
     method=$(echo "$line" | jq -r '.method' 2>/dev/null)
     id=$(echo "$line" | jq -r '.id' 2>/dev/null)
     if [[ "$method" == "initialize" ]]; then
-        echo '{"jsonrpc":"2.0","id":'"$id"',"result":{"protocolVersion":"2026-07-01","capabilities":{"experimental":{},"prompts":{"listChanged":false},"resources":{"subscribe":false,"listChanged":false},"tools":{"listChanged":false}},"serverInfo":{"name":"video","version":"0.0.1"}}}'
+        echo '{"jsonrpc":"2.0","id":'"$id"',"result":{"protocolVersion":"2025-11-25","capabilities":{"experimental":{},"prompts":{"listChanged":false},"resources":{"subscribe":false,"listChanged":false},"tools":{"listChanged":false}},"serverInfo":{"name":"video","version":"0.0.1"}}}'
 
     elif [[ "$method" == "notifications/initialized" ]]; then
         : #do nothing
