@@ -1,0 +1,6 @@
+notes.txt
+.cache/
+.vs/
+.vscode/
+prompts.jsonc
+.DS_store
