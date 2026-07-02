@@ -1,6 +1,8 @@
-# video_mcp - Social Media Video MCP Server
+# social_tools - Social Media Video MCP Server
 
 A minimal MCP (Model Context Protocol) server that transcribes and analyzes social media video links using `yt-dlp` → `ffmpeg` → `OpenAI Whisper`.
+
+**Note:** This tool works with all LLMs because it only outputs text (no visual analysis). The prompts are designed to ask the LLM to acknowledge if the audio makes any references the visuals.
 
 ## Features
 
@@ -47,18 +49,18 @@ Add to your `opencode.jsonc` (`~/.config/opencode/opencode.jsonc` on macOS):
 ```jsonc
 {
   "mcp": {
-    "video_mcp": {
+    "social_tools": {
       "type": "local",
       "enabled": true,
       "command": ["PATH-TO-video_mcp.sh"],
       "cwd": "/path/to/video_mcp/",
-      "timeout": 60000
+      "timeout": 600000
     }
   }
 }
 ```
 
-**Note:** Set a higher timeout (e.g., 600000ms = 10 minutes) for long videos. If the request times out, you may need to reinstall yt-dlp as platform updates can break older versions.
+**Note:** Set a higher timeout (e.g., 1800000 = 30 minutes) for long videos. If the request times out, you may need to reinstall yt-dlp as platform updates can break older versions or increase the timeout.
 
 ## Available Tools
 
