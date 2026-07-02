@@ -42,7 +42,15 @@ conda deactivate
 
 ## Usage
 
-### Configure in Opencode MCP
+## Adding to Your AI Assistant
+
+If you're using an MCP-compatible AI assistant (like Cursor, VS Code with MCP support, or other MCP-enabled tools), you'll need to configure the server there as well.
+
+**For Opencode:** See the "To Configure in Opencode" section below.
+
+**For Other MCP Clients:** I wish you the best of luck.
+
+### To Configure in Opencode
 
 Add to your `opencode.jsonc` (`~/.config/opencode/opencode.jsonc` on macOS):
 
@@ -52,7 +60,7 @@ Add to your `opencode.jsonc` (`~/.config/opencode/opencode.jsonc` on macOS):
     "social_tools": {
       "type": "local",
       "enabled": true,
-      "command": ["PATH-TO-video_mcp.sh"],
+      "command": ["/path/to/video_mcp.sh"],
       "cwd": "/path/to/video_mcp/",
       "timeout": 600000
     }
@@ -77,7 +85,7 @@ Downloads a video, extracts audio, and transcribes it using Whisper.
 
 Prompts can be invoked via `/prompt` in most MCP-compatible software (e.g., `/analyze`, `/summarize`, `/teach`, `/transcribe`).
 
-**Note:** Prompts are optional. The LLM can use natural language to request transcription, and it will understand to use the `transcribe_video` tool automatically. Although the promtps may yeild better result as they are prewritten.
+**Note:** Prompts are optional. The LLM can use natural language to request transcription, and it will understand to use the `transcribe_video` tool automatically. Although the promtps may yield better result as they are prewritten.
 
 ### `analyze`
 Analyzes video content to provide insights on engagement strategies and structure.
